@@ -1,0 +1,24 @@
+title: General Physics from First Principles
+author: YOUR NAME
+copyright: "2026"
+
+execute:
+  execute_notebooks: cache
+  timeout: 300
+
+repository:
+  url: https://github.com/YOUR-USER/YOUR-REPO
+  path_to_book: book
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: true
+  use_edit_page_button: true
+
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - deflist
+    - dollarmath

@@ -1,0 +1,6 @@
+jupyter-book>=1.0.3,<2
+numpy
+scipy
+matplotlib
+pandas
+jupytext
